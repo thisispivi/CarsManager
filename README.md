@@ -223,6 +223,18 @@ CarsManager/
 └── README.md
 ```
 
+## Credits
+
+- The font is [Inter](https://rsms.me/inter/), loaded through
+  [google_fonts](https://pub.dev/packages/google_fonts) under the
+  [SIL Open Font License](https://openfontlicense.org/).
+- Country flags come from the [country_flags](https://pub.dev/packages/country_flags)
+  package (MIT).
+- Charts are drawn with [fl_chart](https://pub.dev/packages/fl_chart) (MIT), and
+  animations use [flutter_animate](https://pub.dev/packages/flutter_animate)
+  (BSD-3-Clause).
+- Car makes and models named in the app are trademarks of their owners.
+
 ## License
 
 [MIT](./LICENSE)
