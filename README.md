@@ -8,7 +8,7 @@ A local-first vehicle companion for tracking fuel, maintenance, insurance,
 taxes, fines, repairs, deadlines, and ownership costs from one dashboard. It is
 built with Flutter and Dart and runs on Android, iOS, the web, and desktop.
 
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white) ![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white) ![Riverpod](https://img.shields.io/badge/Riverpod-40C4FF?style=for-the-badge&logo=flutter&logoColor=white) ![GoRouter](https://img.shields.io/badge/GoRouter-111827?style=for-the-badge&logo=flutter&logoColor=white) ![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white) ![iOS](https://img.shields.io/badge/iOS-000000?style=for-the-badge&logo=apple&logoColor=white) ![Web](https://img.shields.io/badge/Web-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white) ![AI-generated](https://img.shields.io/badge/ai--generated-FF69B4.svg?style=for-the-badge) ![Deprecated](https://img.shields.io/badge/deprecated-6E7681.svg?style=for-the-badge)
+![Flutter](https://img.shields.io/badge/flutter-02569B.svg?style=for-the-badge&logo=flutter&logoColor=white) ![Dart](https://img.shields.io/badge/dart-0175C2.svg?style=for-the-badge&logo=dart&logoColor=white) ![Riverpod](https://img.shields.io/badge/riverpod-40C4FF.svg?style=for-the-badge&logo=flutter&logoColor=white) ![GoRouter](https://img.shields.io/badge/go_router-111827.svg?style=for-the-badge&logo=flutter&logoColor=white) ![Android](https://img.shields.io/badge/android-3DDC84.svg?style=for-the-badge&logo=android&logoColor=white) ![iOS](https://img.shields.io/badge/ios-000000.svg?style=for-the-badge&logo=apple&logoColor=white) ![Web](https://img.shields.io/badge/web-4285F4.svg?style=for-the-badge&logo=googlechrome&logoColor=white) ![Husky](https://img.shields.io/badge/husky-42B983.svg?style=for-the-badge) ![commitlint](https://img.shields.io/badge/commitlint-000000.svg?style=for-the-badge&logo=commitlint&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/github_actions-2088FF.svg?style=for-the-badge&logo=githubactions&logoColor=white) ![GitHub Pages](https://img.shields.io/badge/github_pages-222222.svg?style=for-the-badge&logo=github&logoColor=white) ![AI-generated](https://img.shields.io/badge/ai--generated-FF69B4.svg?style=for-the-badge) ![Deprecated](https://img.shields.io/badge/deprecated-6E7681.svg?style=for-the-badge)
 
 The [web app](https://carsmanager.pivi.dev/) runs in your browser and keeps its
 data in local storage. Android APKs are attached to every
@@ -26,6 +26,8 @@ data in local storage. Android APKs are attached to every
   font through google_fonts, and country_flags.
 - **Storage**: a JSON file on device, or `localStorage` on the web.
 - **Platform services**: flutter_local_notifications, share_plus, file_picker.
+- **Delivery**: GitHub Actions builds the APKs and publishes the web app to
+  GitHub Pages.
 - **Quality**: flutter_lints, riverpod_lint, flutter test, Husky, and
   commitlint.
 
