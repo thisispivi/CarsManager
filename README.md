@@ -1,5 +1,5 @@
 <div align="center">
-  <img alt="Cars Manager banner" src="./logos/CarsManagerBanner.png" width="100%">
+  <img alt="Cars Manager banner" src="./logos/CarsManagerBanner.png" width="1983" height="793" style="max-width: 100%; height: auto;">
 </div>
 
 # [Cars Manager](https://carsmanager.pivi.dev/)
